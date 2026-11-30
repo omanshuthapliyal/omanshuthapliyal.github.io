@@ -7,6 +7,7 @@ authors:
   - "Omanshu Thapliyal"
   - "Prasun Singh"
   - "Ravigopal Vennelakanti"
+aliases: ["/patents/methods-and-systems-for-dynamic-risk-countermeasures-in-networked-systems/"]
 weight: 3
 patent_number: "US12694371B2"
 link: "https://patents.google.com/patent/US12694371B2"
