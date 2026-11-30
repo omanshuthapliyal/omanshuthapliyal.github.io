@@ -5,6 +5,7 @@ authors:
   - "Malarvizhi Sankaranarayanasamy"
   - "Ravigopal Vennelakanti"
 weight: 2
-patent_number: "19/075,633"
+patent_number: "US20260267340A1"
+link: "https://patents.google.com/patent/US20260267340A1"
 tags: []
 ---

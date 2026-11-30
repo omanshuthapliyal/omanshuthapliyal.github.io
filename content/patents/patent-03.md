@@ -1,13 +1,14 @@
 ---
-title: "Methods and Systems for Dynamic Risk Countermeasures in Networked Systems"
+title: "Methods and Systems for Dynamic Risks Countermeasures in Complex Networked Systems"
 authors:
-  - "Neda Zarayeneh"
   - "Malarvizhi Sankaranarayanasamy"
+  - "Pegah Mavaie"
+  - "Neda Zarayeneh"
   - "Omanshu Thapliyal"
   - "Prasun Singh"
   - "Ravigopal Vennelakanti"
-  - "Pegah Mavaie"
 weight: 3
-patent_number: "18/980,872"
+patent_number: "US12694371B2"
+link: "https://patents.google.com/patent/US12694371B2"
 tags: []
 ---
