@@ -164,20 +164,7 @@ This is one quantized research model, two multiple-choice benchmarks, one kind o
 
 Everything above started on a laptop (an M4 Max running llama.cpp), with five notebooks and about twenty to thirty questions per cell. That was enough to see the cost of a pass, the n-hop result and the release's compression, but not enough to trust the three results that went beyond the release. Those three were rerun at scale on a rented machine with two RTX 4090 GPUs, using the same 4-bit model file and llama.cpp release, so that only the sample size changed. Hypotheses, measures and decision rules were written down before any run started, and nothing in the prompts, graders, thresholds or code changed afterwards. One-pass runs that fell into repetition loops were stopped early, which changes no result, since a loop never produces an answer. The core runs took 16.5 hours of wall time.
 
-| Prediction (from the laptop) | Result | Verdict |
-| --- | --- | --- |
-| Load-bearingness is higher at 5 passes than at 1 | -0.057 [-0.085, -0.029], 352 paired questions | Refuted, small effect the other way |
-| Reply compliance rises with passes | +0.19 [0.16, 0.22], mostly at the second pass | Supported |
-| Chain-of-thought compliance stays near zero | 5 of 5,780 | Supported |
-| The catch rate does not fall from 1 to 5 passes | No fall at best of 1 or best of 6 | Holds (Gemma at best of 6 borderline) |
-
-The necessity split in the CoT importance section, and the checks on whether the chain of thought even tries to comply, came from a second, independent reanalysis of the raw scaled data, written after the main results.
-
-- Laptop notebooks (01 to 05), figure code, aggregate results and figures: [github.com/omanshuthapliyal/some-inkling/tree/main/mac](https://github.com/omanshuthapliyal/some-inkling/tree/main/mac)
-- Scaled runs, code and preregistration: [github.com/omanshuthapliyal/some-inkling](https://github.com/omanshuthapliyal/some-inkling) (results and reports on the scaled-run-results branch)
-- Raw outputs of the scaled runs: [github.com/omanshuthapliyal/some-inkling-raw](https://github.com/omanshuthapliyal/some-inkling-raw)
-
-some-inkling is public; the raw-outputs repository is private. GPQA results are reported only in aggregate, and no CoT-Control items are quoted, at the authors' request.
+The code is on GitHub. The laptop notebooks and figures are in [some-inkling/mac](https://github.com/omanshuthapliyal/some-inkling/tree/main/mac), and the scaled runs and their preregistration are in [some-inkling](https://github.com/omanshuthapliyal/some-inkling), with results on the scaled-run-results branch. At the request of its authors, no CoT-Control item is quoted here.
 
 #### Takeaways
 
